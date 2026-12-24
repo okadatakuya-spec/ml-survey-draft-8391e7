@@ -177,7 +177,7 @@ const CLINICS_PARTNER={
  "関東（東京以外）":["千葉院","船橋院","川崎院"],
  "北陸・甲信越":["富山院"],
  "中部":["四日市院"],
- "近畿":["堺東院"],
+ "近畿":["大阪堺東院"],
  "中国・四国":["福山院"]
 };
 const CLINICS=Object.fromEntries(Object.entries(CLINICS_OWN).map(([k,v])=>[k,SHOW_PARTNER?[...v,...(CLINICS_PARTNER[k]||[]).map(c=>c+"（提携院）")]:v]));
